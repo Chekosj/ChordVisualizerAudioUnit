@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <JUCERPROJECT id="EG7wfw" name="Simple EQ" projectType="audioplug" useAppConfig="0"
-              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1">
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" cppLanguageStandard="20"
+              pluginWantsMidiIn="1" pluginCharacteristicsValue="pluginWantsMidiIn">
   <MAINGROUP id="YoJZSq" name="Simple EQ">
     <GROUP id="{80B8C7D3-E6BC-E9A9-2559-1EC8493E0874}" name="Source">
       <FILE id="ZsgLKW" name="PluginProcessor.cpp" compile="1" resource="0"
